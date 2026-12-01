@@ -43,7 +43,7 @@
     <appointmentsVersion>1.3.0</appointmentsVersion>
     <atomfeedVersion>2.5.6</atomfeedVersion>
     <AuditLogVersion>1.1-20180605.115330-1</AuditLogVersion>
-    <forkedBahmnicoreVersion>0.93-1.1.0</forkedBahmnicoreVersion>
+    <forkedBahmnicoreVersion>0.93.1</forkedBahmnicoreVersion>
     <ReferenceDataVersion>0.93-20210923.061737-70</ReferenceDataVersion>
     <BahmniieomodVersion>1.1.0</BahmniieomodVersion>
     <bedmanagementVersion>5.11.0</bedmanagementVersion>
